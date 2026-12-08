@@ -2,6 +2,7 @@ import {useGSAP} from "@gsap/react";
 import gsap from "gsap";
 import {ScrollTrigger} from "gsap/ScrollTrigger";
 import {useRef} from "react";
+import {projects} from "../constants/constants";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -57,65 +58,56 @@ export default function Projects() {
 
         <div className="showcaselayout">
           <div className="first-project-wrapper" ref={project1Ref}>
-            <a href="https://real-estate-app-dejvi.vercel.app">
+            <a href={projects.ttRealEstate.url}>
               <div className="image-wrapper card-border rounded-lg p-4 md:p-4 lg:p-8">
                 <img
-                  src={`${import.meta.env.BASE_URL}images/project1.png`}
-                  alt="T&T Real Estate"
+                  src={projects.ttRealEstate.thumbnailPath}
+                  alt={projects.ttRealEstate.name}
                 />
               </div>
             </a>
 
             <div className="text-content">
-              <h2 className="text-center">T&T Real Estate</h2>
+              <h2 className="text-center">{projects.ttRealEstate.name}</h2>
             </div>
 
-            <p className="mt-1 text-lg">
-              A full-stack real estate platform where users can log in, post
-              listings, and browse homes. Built with Next.js, Clerk, and
-              Supabase for backend data, using Shadcn UI for a clean, modern
-              interface.
-            </p>
+            <p className="mt-1 text-lg">{projects.ttRealEstate.description}</p>
           </div>
 
           <div className="project-list-wrapper">
             <div className="project" ref={project2Ref}>
-              <a href="https://crypto-app-dejvi.vercel.app">
+              <a href={projects.cryptoApp.url}>
                 <div className="image-wrapper card-border rounded-lg p-4 md:p-4 lg:p-8">
                   <img
-                    src={`${import.meta.env.BASE_URL}images/project2.png`}
-                    alt="CryptoApp"
+                    src={projects.cryptoApp.thumbnailPath}
+                    alt={projects.cryptoApp.name}
                   />
                 </div>
               </a>
 
               <div>
-                <h2 className="text-center">CryptoApp</h2>
+                <h2 className="text-center">{projects.cryptoApp.name}</h2>
 
-                <p className="mt-1 text-lg">
-                  A dashboard where users can search for cryptocurrencies and
-                  click on them to view real-time market updates, utilizing
-                  WebSockets to stream data on demand.
-                </p>
+                <p className="mt-1 text-lg">{projects.cryptoApp.description}</p>
               </div>
             </div>
 
             <div className="project" ref={project3Ref}>
-              <a href="https://dejvi-blushi.github.io/Naruto-Storm-2-DEMO">
+              <a href={projects.narutoStorm2WebDebug.url}>
                 <div className="image-wrapper card-border rounded-lg p-4 md:p-4 lg:p-8 ">
                   <img
-                    src={`${import.meta.env.BASE_URL}images/project3.png`}
-                    alt="Naruto Storm 2 DEMO"
+                    src={projects.narutoStorm2WebDebug.thumbnailPath}
+                    alt={projects.narutoStorm2WebDebug.name}
                   />
                 </div>
               </a>
 
               <div>
-                <h2 className="text-center">Naruto Storm 2 DEMO (React)</h2>
+                <h2 className="text-center">
+                  {projects.narutoStorm2WebDebug.name}
+                </h2>
                 <p className="mt-1 text-lg">
-                  A nostalgic web experiment replicating the PS3 boot sequence
-                  and title screen, featuring a fully interactive in-browser 3D
-                  model viewer powered by Three.js.
+                  {projects.narutoStorm2WebDebug.description}
                 </p>
               </div>
             </div>

@@ -11,6 +11,34 @@ const navLinks = [
 
 const words = ["Web Apps", "UIs", "Features"];
 
+const projects = {
+  ttRealEstate: {
+    name: "T&T Real Estate",
+    description: `A full-stack real estate platform where users can log in, post
+                  listings, and browse homes. Built with Next.js, Clerk, and
+                  Supabase for backend data, using Shadcn UI for a clean, modern
+                  interface.`,
+    url: "https://real-estate-app-dejvi.vercel.app",
+    thumbnailPath: `${import.meta.env.BASE_URL}images/project1.png`
+  },
+  cryptoApp: {
+    name: "CryptoApp",
+    description: `A dashboard where users can search for cryptocurrencies and
+                  click on them to view real-time market updates, utilizing
+                  WebSockets to stream data on demand.`,
+    url: "https://crypto-app-dejvi.vercel.app",
+    thumbnailPath: `${import.meta.env.BASE_URL}images/project2.png`
+  },
+  narutoStorm2WebDebug: {
+    name: "Naruto Storm 2 Web Debug Viewer",
+    description: `A nostalgic web experiment replicating the PS3 boot sequence
+                  and title screen, featuring a fully interactive in-browser 3D
+                  model viewer powered by React.js and Three.js.`,
+    url: "https://dejvi-blushi.github.io/Naruto-Storm-2-Web-Debug-Viewer",
+    thumbnailPath: `${import.meta.env.BASE_URL}images/project3.png`
+  }
+};
+
 const SkillsLogos = [
   {
     name: "Next.js",
@@ -69,4 +97,4 @@ const socials = [
   }
 ];
 
-export {words, socials, SkillsLogos, navLinks};
+export {words, projects, socials, SkillsLogos, navLinks};
