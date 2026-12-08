@@ -34,7 +34,7 @@ const projects = {
     description: `A nostalgic web experiment replicating the PS3 boot sequence
                   and title screen, featuring a fully interactive in-browser 3D
                   model viewer powered by React.js and Three.js.`,
-    url: "https://dejvi-blushi.github.io/Naruto-Storm-2-Web-Debug-Viewer",
+    url: "https://dejvi-blushi.github.io/Naruto-Storm-2-DEMO",
     thumbnailPath: `${import.meta.env.BASE_URL}images/project3.png`
   }
 };
